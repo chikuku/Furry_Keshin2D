@@ -15,10 +15,15 @@ There is no reliable way to hand the original base image to a program and automa
 ## Major challenges and breakthroughs
 
 <p align="left">
+[When the model first generated the output]
   <img src="docs/images/bluecat_first_result.png" width="225" alt="第一次產生、尚未調整的臉部結果">
 </p>
 
-[Demo]<img src="docs/images/cat_demo.webp" width="480" alt="Cat demo">
+[Ver 1. Demo]
+<p align="center">
+  <img src="docs/images/cat_demo.webp" width="225" alt="Cat demo">
+</p>
+
 
 ### 1. Duplicate features in the base caused blur and ghosting
 

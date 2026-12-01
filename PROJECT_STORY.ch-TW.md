@@ -14,11 +14,15 @@
 最後的外觀仍需要逐項檢查與實際操作測試。
 ## 初次產生結果與展示
 
-<p align="center">
+<p align="left">
+[模型產生的第一個結果]
   <img src="docs/images/bluecat_first_result.png" width="225" alt="第一次產生、尚未調整的臉部結果">
 </p>
 
-[Demo]<img src="docs/images/cat_demo.webp" width="480" alt="Cat demo">
+[Ver 1. Demo]
+<p align="center">
+  <img src="docs/images/cat_demo.webp" width="225" alt="Cat demo">
+</p>
 
 ## 幾個主要困難與突破
 
