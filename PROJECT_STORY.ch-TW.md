@@ -18,7 +18,7 @@
   <img src="docs/images/bluecat_first_result.png" width="225" alt="第一次產生、尚未調整的臉部結果">
 </p>
 
-[觀看貓咪展示影片（MP4）](docs/images/cat_demo.mp4)
+[Demo]<img src="docs/images/cat_demo.webp" width="480" alt="Cat demo">
 
 ## 幾個主要困難與突破
 

@@ -14,6 +14,12 @@ There is no reliable way to hand the original base image to a program and automa
 
 ## Major challenges and breakthroughs
 
+<p align="left">
+  <img src="docs/images/bluecat_first_result.png" width="225" alt="第一次產生、尚未調整的臉部結果">
+</p>
+
+[Demo]<img src="docs/images/cat_demo.webp" width="480" alt="Cat demo">
+
 ### 1. Duplicate features in the base caused blur and ghosting
 
 Early versions of the head base still contained features such as the eyes. The animated eyes were drawn over the eyes in the base, creating mismatched positions, blurry whites, or a soft-focus ghosting effect. A key breakthrough was to explicitly prompt the model to use a head base without the main facial features, then provide the moving features as separate parts. This prevented the same face from being drawn twice.
