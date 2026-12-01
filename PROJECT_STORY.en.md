@@ -49,7 +49,7 @@ If whiskers are drawn on the face base, they move only with the face and look pa
 - Changing artwork can disturb settings that were already tuned.
 - The sample models and workflow are based on existing examples. Animal features such as ears, whiskers, and a protruding muzzle still need character-specific settings and hand adjustment.
 - A correct still image does not guarantee correct results while turning, looking up, or switching expressions; the model must be operated and checked.
-- In my setup, the character followed the webcam in Chrome, but did not follow it inside OBS's Browser Source. For now, I use a normal browser window and capture that window instead.
+- In my setup, I need to use OBS’s Interact feature to switch the avatar to camera mode. This only works when the UI is visible, so I have to remove ui=0 from the URL. Otherwise, the controls are hidden, and the cat won’t follow my movements.  
 
 ## Copyright and credits
 
