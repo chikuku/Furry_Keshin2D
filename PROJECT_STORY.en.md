@@ -14,9 +14,9 @@ There is no reliable way to hand the original base image to a program and automa
 
 ## Major challenges and breakthroughs
 
-<p align="left">
 [When the model first generated the output]
-  <img src="docs/images/bluecat_first_result.png" width="225" alt="第一次產生、尚未調整的臉部結果">
+<p align="left">
+  <img src="docs/images/bluecat_first_result.png" width="225" alt="the first generated the output before any adjustments">
 </p>
 
 [Ver 1. Demo]
