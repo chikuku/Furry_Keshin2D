@@ -14,7 +14,9 @@
 最後的外觀仍需要逐項檢查與實際操作測試。
 ## 初次產生結果與展示
 
-![第一次產生、尚未調整的臉部結果](docs/images/bluecat_first_result.png)
+<p align="center">
+  <img src="docs/images/bluecat_first_result.png" width="225" alt="第一次產生、尚未調整的臉部結果">
+</p>
 
 [觀看貓咪展示影片（MP4）](docs/images/cat_demo.mp4)
 
